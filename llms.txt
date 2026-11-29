@@ -26,7 +26,7 @@ Pàgina completa: https://saetechai.com/preguntes-frequents.html (ES: https://sa
 - App instal·lable (PWA): des de 2.500 €. App a App Store i Google Play: des de 3.500 €. Marca blanca de l'app de gimnàs: des de 1.200 €.
 - Assistent RAG per a una pime: 2.000-6.000 € d'implantació i normalment menys de 100 €/mes d'ús. Agent d'IA per a una tasca concreta: des de 900 €.
 - Programa de gestió per a gestories: primer mòdul des de 1.500 € (3-4 setmanes); projectes complets des de 2.500 €.
-- Reels amb IA: 149 €/mes (1 per setmana), 249 €/mes (2 per setmana), 59 € un reel solt.
+- Reels setmanals: 149 €/mes (preu de llançament, 4 reels/mes), 249 €/mes després, 59 € un reel solt.
 - Revisió de seguretat i LQPD d'un portal: des de 450 €, informe en una setmana.
 - LQPD: Llei qualificada 29/2021, del 28 d'octubre, de protecció de dades personals (equivalent andorrà del RGPD). Autoritat: APDA.
 - Multes LQPD (art. 73): lleus 500-15.000 €; greus 15.001-30.000 €; molt greus 30.001-100.000 €.
