@@ -318,3 +318,16 @@ section.err .h1{font-size:clamp(72px,14vw,140px);line-height:1;color:var(--accen
 .related h2{font-size:20px;margin:0 0 12px}.related ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .related li a{color:var(--text);text-decoration:none;border-bottom:1px solid var(--line-2)}.related li a:hover{color:var(--accent);border-color:var(--accent)}
 .related li::before{content:"→ ";color:var(--accent)}.related .rel-svc{margin:16px 0 0;color:var(--muted);font-size:15px}.related .rel-svc a{color:var(--accent)}
+/* v3.6: chips de servei, graella de 4, secció de seguretat */
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.chips span{font-size:12.5px;line-height:1.2;padding:5px 10px;border-radius:999px;border:1px solid var(--line-2);color:var(--muted);background:rgba(255,255,255,.02)}
+.grid-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1000px){.grid-4{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.grid-4{grid-template-columns:1fr}}
+.card .tag{font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--accent)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap}
+.sec-head .section-head{flex:1 1 520px}
+.status{display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border-radius:999px;border:1px solid var(--line-2);background:rgba(255,255,255,.03);font-size:13.5px;color:var(--text);white-space:nowrap;margin-top:6px}
+.status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent)}
+#seguretat .hero-facts{margin-top:28px}
+#problema .card h3{font-size:19px}
